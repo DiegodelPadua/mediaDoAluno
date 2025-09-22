@@ -1,12 +1,12 @@
 package br.senai.sp.jandira.media;
 
-import br.senai.sp.jandira.Aluno;
+import br.senai.sp.jandira.media.modelo.Aluno;
 
-public class Media_do_aluno {
+public class MediaDoAluno {
     public static void main(String[] args) {
         Aluno aluno = new Aluno();
         aluno.obterDados();
-        
+
 
 
 

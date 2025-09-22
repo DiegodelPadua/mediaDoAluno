@@ -1,4 +1,4 @@
-package br.senai.sp.jandira;
+package br.senai.sp.jandira.media.modelo;
 
 import java.util.Scanner;
 
@@ -15,7 +15,7 @@ public class Aluno {
     public void obterDados() {
         Scanner leitor =new Scanner(System.in);
         System.out.println("***CÁLCULO DE MÉDIA ESCOLAR***");
-        System.out.println("------------------------------");
+        System.out.println("-------------------------------------------------");
 
         //Obtendo o nome do aluno
         System.out.println("Digite o nome do Aluno(a):");
@@ -30,21 +30,21 @@ public class Aluno {
         nota3 = leitor.nextDouble();
         System.out.println("Digite o valor da quarta nota:");
         nota4 = leitor.nextDouble();
-        System.out.println("------------------------------");
+        System.out.println("-------------------------------------------------");
 
-        calculoDaMedia();
+        calcularMedia();
 
 
 
 
     }
-    public void calculoDaMedia(){
+    public void calcularMedia(){
         media = (nota1 + nota2 + nota3 + nota4)/4;
 
-        condicao();
+        definirSituacaoDoAluno();
 
     }
-    public void condicao(){
+    public void definirSituacaoDoAluno(){
         if(media >= 5){
             System.out.println("Média do Aluno " + media);
             System.out.println("O(a) aluno(a): " + nomeDoAluno + " está Aprovado!");
